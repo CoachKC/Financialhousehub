@@ -133,6 +133,7 @@ a { color: var(--green); }
   height: 280px;
   object-fit: cover;
   border-radius: 50%;
+  object-position: center 30%;
   border: 6px solid var(--gold-light);
   box-shadow: 0 12px 30px rgba(15, 61, 46, 0.18);
 }
@@ -235,3 +236,10 @@ a { color: var(--green); }
   .nav { gap: 14px; }
   .nav a { font-size: 0.85rem; }
 }
+
+/* FHH master logo (Dec 2026) */
+.logo { flex-direction: row; align-items: center; gap: 10px; }
+.logo-text { display: flex; flex-direction: column; line-height: 1.2; }
+.logo-mark { height: 44px; width: auto; border-radius: 6px; }
+.brand-banner { background: #0b3a25; text-align: center; padding: 20px 16px; }
+.brand-banner img { width: 100%; max-width: 560px; height: auto; display: block; margin: 0 auto; }
