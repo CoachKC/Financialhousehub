@@ -277,3 +277,7 @@ a { color: var(--green); }
 .workshop-cta { margin: 6px 0 10px; }
 .workshop-cta { display: flex; flex-wrap: wrap; gap: 12px; }
 .pay-note { font-size: .9rem; color: var(--muted); margin: 0 0 10px; }
+.booking-steps { background: var(--green-light); border-left: 4px solid var(--gold); border-radius: var(--radius); padding: 16px 20px; margin: 10px 0 16px; max-width: 720px; }
+.booking-steps h3 { margin: 0 0 8px; color: var(--green-deep); font-size: 1.05rem; }
+.booking-steps ol { margin: 0; padding-left: 20px; }
+.booking-steps li { margin: 4px 0; }
