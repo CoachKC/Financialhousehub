@@ -281,3 +281,13 @@ a { color: var(--green); }
 .booking-steps h3 { margin: 0 0 8px; color: var(--green-deep); font-size: 1.05rem; }
 .booking-steps ol { margin: 0; padding-left: 20px; }
 .booking-steps li { margin: 4px 0; }
+
+/* Coach K passion quote (Dec 2026) */
+.passion-quote { background: var(--green-deep); color: var(--white); padding: 56px 0; text-align: center; }
+.passion-quote .pq-stat { font-size: 1.15rem; color: var(--gold-light); max-width: 720px; margin: 0 auto 22px; }
+.pq-stat span { display: block; font-size: 2.6rem; font-weight: 800; color: var(--gold); line-height: 1.1; margin-bottom: 6px; }
+.pq-stat sup a { color: var(--gold-light); text-decoration: none; }
+.passion-quote blockquote { margin: 0 auto; max-width: 760px; }
+.passion-quote blockquote p { color: var(--white); max-width: none; font-size: 1.25rem; line-height: 1.6; font-style: italic; margin: 0 0 16px; }
+.passion-quote blockquote footer { color: var(--gold); font-weight: 700; }
+.passion-quote .pq-source { font-size: .78rem; color: rgba(255,255,255,.6); max-width: 720px; margin: 24px auto 0; }
